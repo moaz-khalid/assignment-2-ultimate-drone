@@ -1,0 +1,100 @@
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    #navbar .container,
+    #hero-section .container,
+    #Reviews-Section .container .ratings-reviews,
+    #footer .container .upper,
+    #footer .container .lower .content {
+        flex-direction: column;
+    }
+
+    #navbar .navbar-links ol {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-left: 0;
+    }
+
+    #hero-section .container {
+        padding: 30px 0;
+    }
+
+    #hero-section .container .flex-2,
+    #Reviews-Section .container .ratings-reviews .ratings-section,
+    #Reviews-Section .container .ratings-reviews .reviews-section {
+        width: 100%;
+    }
+    #Reviews-Section .container .ratings-reviews .ratings-section{
+        position: unset;
+    }
+
+    #key-features .container .cards-section .card,
+    #Related-Products-Section .container .cards-section .card {
+        width: 100%;
+    }
+
+    #key-features,
+    #Reviews-Section,
+    #Related-Products-Section,
+    #footer {
+        padding: 30px 15px;
+    }
+
+    #footer .container .upper .about {
+        width: 100%;
+    }
+
+    #footer .container .upper .links {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+/* Small devices (600px to 767px) */
+@media only screen and (min-width: 600px) and (max-width: 767px) {
+    #key-features .container .cards-section .card,
+    #Related-Products-Section .container .cards-section .card {
+        width: calc(50% - 15px);
+    }
+        #hero-section .container {
+        padding: 40px 20px;
+        gap: 25px;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+/* Medium devices (tablets, 768px to 991px) */
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    #key-features .container .cards-section .card,
+    #Related-Products-Section .container .cards-section .card {
+        width: calc(50% - 15px);
+    }
+
+    #hero-section .container {
+        padding: 40px 0;
+        gap: 25px;
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #Reviews-Section .container .ratings-reviews .ratings-section {
+        padding: 20px;
+    }
+
+    #footer .container .upper .links {
+        gap: 40px;
+    }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+}
